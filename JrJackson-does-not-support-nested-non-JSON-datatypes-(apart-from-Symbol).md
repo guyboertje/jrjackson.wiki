@@ -2,7 +2,9 @@ When a non JSON datatype is passed into the dump method as the root object, a sp
 
 However if a JSON datatype is passed into the dump method then JrJackson expects all elements in the object graph to be JSON datatypes, there is one exception to this - Ruby Symbol, because there is a standard Jackson ToString serializer class that is easy to register for the org.jruby.RubySymbol java class.
 
-There are a number of reasons why I think this functionality will NOT make it into JrJackson anytime soon.
+I don't think JrJackson will include the handling of non JSON datatyped objects in Hash keys or values or Array values anytime soon.
+
+Calling to_json from the ruby side or the java side hands over control to the object, which will in all likelyhood invoke a new serializer session to serialize a Hash (which may include more non JSON datatype objects creating more serializer sessions).  What Ruby really needs is a universal **to_json_data** method so the same serializer session can be used for the whole object graph.
 
 On the Ruby side
 
