@@ -2,7 +2,7 @@ When a non JSON datatype is passed into the dump method as the root object, a sp
 
 However if a JSON datatype is passed into the dump method then JrJackson expects all elements in the object graph to be JSON datatypes, there is one exception to this - Ruby Symbol, because there is a standard Jackson ToString serializer class that is easy to register for the org.jruby.RubySymbol java class.
 
-There are a number of reasons why I don't think this functionality will NOT make it into JrJackson anytime soon.
+There are a number of reasons why I think this functionality will NOT make it into JrJackson anytime soon.
 
 On the Ruby side
 
