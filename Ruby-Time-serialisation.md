@@ -1,6 +1,9 @@
 TL;DR set the TZ environment variable for the JVM if you want consistent serialized strings. e.g.
 ``` TZ=UTC jirb ```
 
+With v 0.2.8 you can supply a DateTime format and timezone options to JrJackson
+See the tests for details.
+
 Please be aware of the following:
 
 Using MRI 2.1.3 and JRuby 1.7.17 Java version "1.7.0_65"
