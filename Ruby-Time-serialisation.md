@@ -102,4 +102,4 @@ It gets more weird.  Based on object_ids, Date instance to_date returns self as 
 
 **Conclusion**
 
-All the time string representations can be parsed back to the same Float value and that is what is important.
+In all the above cases time string representations can be parsed back to the same Float value and that is what is important.
